@@ -1,0 +1,11 @@
+IPL_PROJECT.cache/
+IPL_PROJECT.hw/
+IPL_PROJECT.ip_user_files/
+IPL_PROJECT.runs/
+IPL_PROJECT.sim/
+.Xil/
+*.wdb
+*.jou
+*.log
+listing*.txt
+sizes.txt
